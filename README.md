@@ -1,2 +1,2 @@
-# Web-Projectt
+# Web-Project
 Quiz Game a mini project
